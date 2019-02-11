@@ -11,7 +11,7 @@ ramp published input and remap to turtlebot input
 ```
 ./keys_to_twist_with_ramps.py cmd_vel:=cmd_vel_mux/input/teleop
 ```
-rviz
+[rviz](https://github.com/NathanaelGandhi/teleop-bot/wiki/Rviz)
 ```
 rosrun rviz rviz
 ```
