@@ -1,7 +1,7 @@
 ### Installing rviz 
 ```
-sudo apt-get update
-sudo apt-get install rviz
+sudo apt update
+sudo apt install rviz
 ```
 ### Run rviz
 ```
