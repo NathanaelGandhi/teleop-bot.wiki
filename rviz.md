@@ -1,13 +1,13 @@
-# Installing rviz 
+### Installing rviz 
 ```
 sudo apt-get update
 sudo apt-get install rviz
 ```
-# Run rviz
+### Run rviz
 ```
 rosrun rviz rviz
 ```
-# Configure rviz
+### Configure rviz
 1. Select fixed frame - camera_depth_frame
 2. Add RobotModel
 3. Add PointCloud2
